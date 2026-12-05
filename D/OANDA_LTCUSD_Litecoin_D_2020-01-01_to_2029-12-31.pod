@@ -6,7 +6,7 @@
   "chunk_end": "2029-12-31",
   "parquet_file": "OANDA_LTCUSD_Litecoin_D_2020-01-01_to_2029-12-31.parquet",
   "data_file": "OANDA_LTCUSD_Litecoin_D_2020-01-01_to_2029-12-31.parquet",
-  "row_count": 1877,
+  "row_count": 1878,
   "first_candle": {
     "time": 1578002400,
     "Time": "2020-01-02T22:00:00.000000000Z",
@@ -17,16 +17,16 @@
     "volume": 10824
   },
   "last_candle": {
-    "time": 1796248800,
-    "Time": "2026-12-02T22:00:00.000000000Z",
-    "open": 41.84,
-    "high": 41.9,
-    "low": 38.28,
-    "close": 40.56,
-    "volume": 22270
+    "time": 1796335200,
+    "Time": "2026-12-03T22:00:00.000000000Z",
+    "open": 40.62,
+    "high": 40.9,
+    "low": 37.02,
+    "close": 37.36,
+    "volume": 20335
   },
   "csv_file": "OANDA_LTCUSD_Litecoin_D_2020-01-01_to_2029-12-31.parquet",
-  "csv_row_count": 1877,
+  "csv_row_count": 1878,
   "csv_first_candle": {
     "time": 1578002400,
     "Time": "2020-01-02T22:00:00.000000000Z",
@@ -37,17 +37,17 @@
     "volume": 10824
   },
   "csv_last_candle": {
-    "time": 1796248800,
-    "Time": "2026-12-02T22:00:00.000000000Z",
-    "open": 41.84,
-    "high": 41.9,
-    "low": 38.28,
-    "close": 40.56,
-    "volume": 22270
+    "time": 1796335200,
+    "Time": "2026-12-03T22:00:00.000000000Z",
+    "open": 40.62,
+    "high": 40.9,
+    "low": 37.02,
+    "close": 37.36,
+    "volume": 20335
   },
   "status": "VERIFIED_PARTIAL",
-  "verified_at": "2026-12-04T00:48:57.000000000Z",
-  "generated_at": "2026-12-04T00:48:57.000000000Z",
+  "verified_at": "2026-12-05T07:15:27.000000000Z",
+  "generated_at": "2026-12-05T07:15:27.000000000Z",
   "download_request": {
     "total_api_blocks_in_run": 1,
     "chunk_api_blocks": 1,
@@ -55,8 +55,8 @@
     "permanent_error_details": [],
     "all_block_outcomes": [
       {
-        "from": "2026-11-29T22:00:00Z",
-        "to": "2026-12-03T22:00:00Z",
+        "from": "2026-12-01T22:00:00Z",
+        "to": "2026-12-04T22:00:00Z",
         "code": 200,
         "msg": "OK"
       }
